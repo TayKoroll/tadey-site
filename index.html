@@ -4,215 +4,161 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Тадей, менеджер з нерухомості STATUS — Івано-Франківськ</title>
-<meta name="description" content="Тадей, менеджер з нерухомості агенції STATUS в Івано-Франківську. Продаж і купівля квартир та будинків, пошук під запит, консультації.">
+<meta name="description" content="Тадей, менеджер з нерухомості агенції STATUS в Івано-Франківську. Продаж квартир і будинків власників, підбір житла для покупців.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Тадей — менеджер з нерухомості STATUS, Івано-Франківськ">
+<meta property="og:description" content="Продаж квартир і будинків власників, підбір житла для покупців в Івано-Франківську та області.">
+<meta property="og:image" content="https://tadeystatus.com.ua/tadey.jpg">
+<meta property="og:url" content="https://tadeystatus.com.ua/">
+<meta property="og:locale" content="uk_UA">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap&subset=cyrillic" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap&subset=cyrillic" rel="stylesheet">
 <style>
 :root{
-  --green:#002212; --green-2:#0C3522; --gold:#CE9A43; --gold-soft:#E7CF9F;
-  --bg:#EEF1EC; --card:#FFFFFF; --ink:#002212; --muted:#4B5F54; --line:rgba(0,34,18,.14);
-  --ill-bg:#DCE5DE; --ill-body:#0E4A2E; --ill-tower:#002212; --ill-note:#2F6B4A;
-  --skin:#E9C7A0; --skin-2:#D6AC84; --hair:#3A2A1E;
+  --green:#002212; --green-2:#0A2E1C; --gold:#CE9A43; --gold-soft:#E7CF9F; --cream:#F3F0E6;
+  --bg:#F3F0E6; --card:#FFFFFF; --ink:#002212; --muted:#4F5F55; --line:rgba(0,34,18,.13);
   --serif:"Playfair Display", Georgia, "Times New Roman", serif;
   --sans:"Montserrat", "Segoe UI", Roboto, Arial, sans-serif;
-  box-sizing:border-box;
-  padding-top:env(safe-area-inset-top,0px);
-  padding-bottom:env(safe-area-inset-bottom,0px);
 }
 @media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){
-    --bg:#00170C; --card:#062817; --ink:#EDEBE3; --muted:#A8B7AD; --line:rgba(206,154,67,.22);
-    --ill-bg:#0A3521; --ill-body:#1E6B45; --ill-tower:#0F4A2E; --ill-note:#2A7A50;
-  }
+  :root{--bg:#00170C; --card:#05241A; --ink:#ECE9E0; --muted:#A6B4AA; --line:rgba(206,154,67,.2)}
 }
-:root[data-theme="dark"]{
-  --bg:#00170C; --card:#062817; --ink:#EDEBE3; --muted:#A8B7AD; --line:rgba(206,154,67,.22);
-  --ill-bg:#0A3521; --ill-body:#1E6B45; --ill-tower:#0F4A2E; --ill-note:#2A7A50;
-}
-html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px);scroll-behavior:smooth}
 *,*::before,*::after{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;padding-bottom:78px}
-img,svg{max-width:100%;display:block}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;padding-bottom:76px}
+img{max-width:100%;display:block}
+svg{display:block}
 a{color:inherit}
-:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
-.wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 20px}
-h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.15;margin:0}
-h2{font-size:clamp(1.75rem,5vw,2.4rem)}
-h3{font-size:1.2rem}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.15;margin:0}
+h2{font-size:clamp(1.7rem,4.6vw,2.3rem)}
 p{margin:0}
-section{padding:60px 0}
-.intro{max-width:40ch;margin-top:10px;color:var(--muted)}
+section{padding:64px 0}
+.eyebrow{font-size:.78rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
 
 /* buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 22px;border-radius:999px;font:600 1rem/1 var(--sans);text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
-.btn svg{width:20px;height:20px;flex:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:8px;font:600 .95rem/1 var(--sans);text-decoration:none;border:1px solid transparent;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.btn svg{width:18px;height:18px;flex:none}
 .btn-gold{background:var(--gold);color:var(--green)}
 .btn-gold:hover{background:var(--gold-soft)}
-.btn-ghost{border-color:rgba(231,207,159,.55);color:#F3EEE2;background:transparent}
-.btn-ghost:hover{border-color:var(--gold);color:var(--gold-soft)}
-.btn-green{background:var(--green);color:#F3EEE2}
-.btn-line{border-color:var(--line);color:var(--ink);background:transparent}
+.btn-line{border-color:rgba(231,207,159,.45);color:var(--cream);background:transparent}
 .btn-line:hover{border-color:var(--gold)}
-:root[data-theme="dark"] .btn-green{background:var(--gold);color:var(--green)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn-green{background:var(--gold);color:var(--green)}}
+.btn-dark{background:var(--green);color:var(--cream)}
+.btn-dark:hover{background:var(--green-2)}
+@media (prefers-color-scheme:dark){.btn-dark{background:var(--gold);color:var(--green)}.btn-dark:hover{background:var(--gold-soft)}}
 
 /* header */
-.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--green);border-bottom:1px solid rgba(206,154,67,.25)}
-.top .wrap{display:flex;align-items:center;gap:14px;height:64px}
-.logo{display:flex;flex-direction:column;text-decoration:none;color:#F3EEE2;line-height:1;margin-right:auto}
-.logo b{font-family:var(--serif);font-size:1.45rem;letter-spacing:.14em;color:var(--gold)}
-.logo span{font-size:.62rem;letter-spacing:.32em;margin-top:4px;opacity:.8}
-.logo img{width:52px;height:52px;border-radius:6px}
-footer .logo img{width:72px;height:72px}
-.nav-link{color:#F3EEE2;text-decoration:none;font-weight:600;font-size:.92rem;padding:10px 4px}
+.top{position:sticky;top:0;z-index:20;background:var(--green);border-bottom:1px solid rgba(206,154,67,.2)}
+.top .wrap{display:flex;align-items:center;gap:20px;height:64px}
+.logo{margin-right:auto}
+.logo img{width:46px;height:46px;border-radius:4px}
+.nav-link{color:var(--cream);text-decoration:none;font-weight:500;font-size:.9rem}
 .nav-link:hover{color:var(--gold-soft)}
-.top .btn{min-height:42px;padding:0 18px;font-size:.9rem}
+.top .btn{min-height:40px;padding:0 16px;font-size:.88rem}
 
 /* hero */
-.hero{background:var(--green);color:#F3EEE2;padding:28px 0 44px;overflow:hidden;position:relative}
-.hero::after{content:"";position:absolute;right:-160px;top:-120px;width:420px;height:420px;border-radius:50%;border:1px solid rgba(206,154,67,.22);pointer-events:none}
-.hero-id{display:grid;grid-template-columns:124px 1fr;gap:18px;align-items:center}
-.portrait{width:100%;aspect-ratio:1;border-radius:50%;padding:4px;border:2px solid var(--gold);box-shadow:0 10px 30px rgba(0,0,0,.35)}
-.portrait img{width:100%;height:100%;object-fit:cover;border-radius:50%;background:var(--green-2)}
-.hero h1{font-size:clamp(2.6rem,11vw,5rem);font-weight:700;color:#FBF8F1}
-.role{font-size:1rem;color:var(--gold-soft);margin-top:6px;font-weight:600;line-height:1.35}
-.city{display:flex;align-items:center;gap:6px;margin-top:6px;font-size:.95rem;color:#DCE3DE}
-.city svg{width:16px;height:16px;color:var(--gold)}
-.lead{font-family:var(--serif);font-size:clamp(1.3rem,4.8vw,1.75rem);line-height:1.35;margin-top:22px;max-width:24ch}
-.sublead{margin-top:10px;font-size:1.02rem;color:#DCE3DE;max-width:36ch}
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 22px;padding:0;list-style:none}
-.tags li{font-size:.85rem;padding:7px 14px;border-radius:999px;background:rgba(206,154,67,.14);color:var(--gold-soft)}
-.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
-.hero-actions .btn{flex:1 1 180px}
-.insta{display:inline-flex;align-items:center;gap:8px;margin-top:18px;color:#DCE3DE;font-weight:500;font-size:.95rem;text-underline-offset:5px;text-decoration-color:rgba(206,154,67,.6)}
-.insta svg{width:18px;height:18px;color:var(--gold)}
+.hero{background:var(--green);color:var(--cream);padding:40px 0 56px}
+.hero .wrap{display:grid;gap:28px}
+.hero-photo{width:150px;aspect-ratio:1;border-radius:50%;overflow:hidden;background:var(--green-2)}
+.hero-photo img{width:100%;height:100%;object-fit:cover}
+.hero h1{font-size:clamp(2.6rem,10vw,4.2rem);color:#FBF8F1;margin-top:10px}
+.hero .lead{font-size:clamp(1.05rem,3.6vw,1.2rem);margin-top:16px;max-width:34ch;color:#DDE4DF}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero-actions .btn{flex:1 1 190px;max-width:260px}
+.socials{display:flex;gap:22px;margin-top:22px;font-size:.9rem}
+.socials a{color:#C9D3CC;text-underline-offset:4px;text-decoration-color:rgba(206,154,67,.5)}
+.socials a:hover{color:var(--gold-soft)}
 
+/* facts */
+.facts{border-bottom:1px solid var(--line);padding:0}
+.facts ul{list-style:none;margin:0;padding:0;display:grid}
+.facts li{padding:22px 0;border-top:1px solid var(--line)}
+.facts li:first-child{border-top:0}
+.facts b{display:block;font-family:var(--serif);font-weight:500;font-size:1.35rem}
+.facts span{color:var(--muted);font-size:.92rem}
 
-/* intro video */
-.video-sec{background:var(--card);border-bottom:1px solid var(--line)}
-.video-sec .wrap{display:grid;gap:28px;justify-items:center;text-align:center}
-.video-sec .intro{margin-inline:auto}
-.vframe{position:relative;width:min(78vw,300px);aspect-ratio:9/16;border-radius:26px;overflow:hidden;border:1px solid var(--gold);background:var(--green);box-shadow:0 18px 40px rgba(0,34,18,.25)}
-.vframe video{width:100%;height:100%;object-fit:cover;display:block;background:var(--green)}
-.vplay{position:absolute;inset:0;display:grid;place-items:center;border:0;padding:0;background:linear-gradient(180deg,rgba(0,34,18,0) 45%,rgba(0,34,18,.55));cursor:pointer}
-.vplay img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.vplay .pbtn{position:relative;width:78px;height:78px;border-radius:50%;background:var(--gold);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.35)}
-.vplay .pbtn svg{width:30px;height:30px;margin-left:5px;color:var(--green)}
-.vplay .vlabel{position:absolute;left:0;right:0;bottom:18px;color:#FBF8F1;font-weight:600;font-size:.95rem}
-.vplay[hidden]{display:none}
-.verr{font-size:.9rem;color:var(--muted)}
-.hero-links{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:18px}
-.hero-links .insta{margin-top:0}
-@media (min-width:760px){
-  .video-sec .wrap{grid-template-columns:1fr auto;text-align:left;justify-items:start;align-items:center;gap:56px}
-  .video-sec .intro{margin-inline:0}
-  .vframe{width:320px}
-}
-
-/* toggle */
-.switch{display:grid;grid-template-columns:1fr 1fr;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px;margin:24px 0 20px;max-width:420px}
-.switch button{min-height:48px;border:0;border-radius:999px;background:transparent;color:var(--ink);font:600 1rem var(--sans);cursor:pointer;transition:background .25s,color .25s}
-.switch button[aria-selected="true"]{background:var(--green);color:var(--gold-soft)}
-:root[data-theme="dark"] .switch button[aria-selected="true"]{background:var(--gold);color:var(--green)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .switch button[aria-selected="true"]{background:var(--gold);color:var(--green)}}
-.panel{display:grid;gap:20px;animation:show .35s ease}
-.panel[hidden]{display:none}
-@keyframes show{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-.ill{background:var(--ill-bg);border-radius:24px;overflow:hidden}
-.ill svg{width:100%;height:auto}
-.services{display:grid;gap:12px;margin:0;padding:0;list-style:none}
-.services li{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px;display:grid;grid-template-columns:40px 1fr;gap:14px;align-items:start}
-.ico{width:40px;height:40px;border-radius:12px;background:rgba(206,154,67,.16);display:grid;place-items:center;color:var(--gold)}
-.ico svg{width:22px;height:22px}
-.services p{color:var(--muted);font-size:.95rem;margin-top:4px}
-.panel .btn{justify-self:start}
+/* services */
+.cols{display:grid;gap:48px;margin-top:8px}
+.col h2{margin-bottom:10px}
+.col > p{color:var(--muted);max-width:42ch}
+.steps{list-style:none;margin:24px 0 28px;padding:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:36px 1fr;gap:12px;padding:14px 0;border-top:1px solid var(--line)}
+.steps li:last-child{border-bottom:1px solid var(--line)}
+.steps li::before{content:counter(s,decimal-leading-zero);font-family:var(--serif);color:var(--gold);font-size:1.05rem;line-height:1.5}
+.note{margin-top:48px;color:var(--muted);font-size:.95rem}
 
 /* about */
-.about .wrap{display:grid;gap:24px;align-items:center}
-.about-photo{width:140px;height:140px;border-radius:50%;overflow:hidden}
-.about-photo img{width:100%;height:100%;border-radius:50%;object-fit:cover;background:var(--green-2)}
-.about-text p{margin-top:14px;max-width:58ch}
+.about{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about .wrap{max-width:720px}
+.about p{margin-top:16px;font-size:1.05rem}
 
 /* contact */
-.contact{background:var(--green);color:#F3EEE2}
-.contact .wrap{display:grid;gap:40px}
-.contact .intro{color:#C9D3CC}
-.channels{display:grid;gap:10px;margin:22px 0 0;padding:0;list-style:none}
-.channels a{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:center;padding:12px 14px;border-radius:16px;background:rgba(255,255,255,.04);border:1px solid rgba(206,154,67,.2);text-decoration:none;transition:border-color .2s}
-.channels a:hover{border-color:var(--gold)}
-.channels .main{background:var(--gold);color:var(--green);border-color:var(--gold)}
-.channels .main small{color:var(--green);opacity:.75}
-.channels .main .ico{background:rgba(0,34,18,.12);color:var(--green)}
-.channels .ico{width:44px;height:44px;background:rgba(206,154,67,.14)}
-.channels small{display:block;color:#A9BBAF;font-size:.8rem}
-.channels span{font-weight:600;word-break:break-word}
-.contact h3{font-size:1.5rem}
-form{display:grid;gap:16px;margin-top:18px}
-label{font-size:.9rem;font-weight:600;color:var(--gold-soft)}
+.contact{background:var(--green);color:var(--cream)}
+.contact .wrap{display:grid;gap:44px}
+.contact .sub{color:#C9D3CC;margin-top:10px}
+.channels{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:0}
+.channels a{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 0;border-top:1px solid rgba(206,154,67,.22);text-decoration:none}
+.channels li:last-child a{border-bottom:1px solid rgba(206,154,67,.22)}
+.channels small{color:#A9BBAF;font-size:.85rem}
+.channels span{font-weight:600}
+.channels a:hover span{color:var(--gold-soft)}
+.contact h3{font-size:1.45rem}
+form{display:grid;gap:16px;margin-top:20px}
+label,legend{font-size:.88rem;font-weight:500;color:#C9D3CC}
 .field{display:grid;gap:6px}
-input,textarea{width:100%;font:500 1rem var(--sans);color:#FBF8F1;background:var(--green-2);border:1px solid rgba(206,154,67,.3);border-radius:14px;padding:14px 16px;min-height:52px}
-textarea{min-height:88px;resize:vertical}
-input::placeholder,textarea::placeholder{color:#8FA597}
-input:focus,textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(206,154,67,.25)}
+input,textarea{width:100%;font:500 1rem var(--sans);color:#FBF8F1;background:var(--green-2);border:1px solid rgba(206,154,67,.28);border-radius:8px;padding:13px 14px;min-height:50px}
+textarea{min-height:96px;resize:vertical}
+input::placeholder,textarea::placeholder{color:#7F978A}
+input:focus,textarea:focus{outline:none;border-color:var(--gold)}
 fieldset{border:0;margin:0;padding:0}
-legend{font-size:.9rem;font-weight:600;color:var(--gold-soft);margin-bottom:8px;padding:0}
+legend{margin-bottom:8px;padding:0}
 .goals{display:flex;flex-wrap:wrap;gap:8px}
 .goals input{position:absolute;opacity:0;width:1px;height:1px}
-.goals label{color:#F3EEE2;font-weight:500;font-size:.95rem;padding:11px 16px;border-radius:999px;border:1px solid rgba(206,154,67,.35);cursor:pointer}
+.goals label{color:var(--cream);font-size:.92rem;padding:10px 16px;border-radius:8px;border:1px solid rgba(206,154,67,.32);cursor:pointer}
 .goals input:checked+label{background:var(--gold);color:var(--green);border-color:var(--gold);font-weight:600}
-.goals input:focus-visible+label{outline:3px solid var(--gold);outline-offset:3px}
+.goals input:focus-visible+label{outline:2px solid var(--gold);outline-offset:3px}
 .error{color:#F4B7A0;font-size:.9rem;min-height:1.2em}
-.send{display:grid;gap:10px;grid-template-columns:1fr 1fr}
-.send .btn{padding:0 12px}
 .hint{font-size:.85rem;color:#A9BBAF}
-.hint a{color:var(--gold-soft);font-weight:600;text-underline-offset:3px}
-.add{width:100%;min-height:56px;font-size:1.05rem}
-.example{justify-self:start;margin-top:2px;background:none;border:0;padding:8px 0;color:var(--gold-soft);font:600 .88rem var(--sans);text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.hint a{color:var(--gold-soft);text-underline-offset:3px}
+.send{width:100%}
 
-footer{background:var(--green);color:#A9BBAF;border-top:1px solid rgba(206,154,67,.2);padding:28px 0 36px;font-size:.88rem}
-footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center}
+footer{background:var(--green);color:#93A79A;border-top:1px solid rgba(206,154,67,.18);padding:26px 0 32px;font-size:.85rem}
 
 /* mobile bottom bar */
-.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:8px;padding:10px 12px;padding-bottom:calc(10px + env(safe-area-inset-bottom,0px));background:rgba(0,34,18,.97);border-top:1px solid rgba(206,154,67,.3)}
-.bar .btn{min-height:48px;padding:0 8px;font-size:.9rem;gap:7px}
-.bar .btn svg{width:18px;height:18px}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(0,34,18,.97);border-top:1px solid rgba(206,154,67,.25)}
+.bar .btn{min-height:46px;padding:0 8px;font-size:.88rem;gap:7px}
+.bar .btn svg{width:17px;height:17px}
 
-.toast{position:fixed;left:50%;bottom:calc(92px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);opacity:0;pointer-events:none;background:var(--gold);color:var(--green);font-weight:600;font-size:.92rem;padding:12px 18px;border-radius:14px;max-width:min(92vw,420px);text-align:center;z-index:40;transition:opacity .25s,transform .25s}
+.toast{position:fixed;left:50%;bottom:calc(90px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);opacity:0;pointer-events:none;background:var(--gold);color:var(--green);font-weight:600;font-size:.92rem;padding:12px 18px;border-radius:8px;max-width:min(92vw,420px);text-align:center;z-index:40;transition:opacity .25s,transform .25s}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 
-@media (max-width:380px){ .nav-link{display:none} }
+@media (max-width:380px){.nav-link{display:none}}
 @media (min-width:760px){
-  section{padding:88px 0}
-  .hero{padding:64px 0 80px}
-  .hero-id{grid-template-columns:220px 1fr;gap:40px}
-  .lead{margin-top:32px}
-  .panel{grid-template-columns:1fr 1fr;align-items:center;gap:32px}
-  .panel .ill{grid-row:span 2}
-  .about .wrap{grid-template-columns:auto 1fr;gap:40px}
-  .about-photo{width:200px;height:200px}
-  .contact .wrap{grid-template-columns:.9fr 1.1fr;align-items:start;gap:56px}
+  section{padding:96px 0}
+  .hero{padding:80px 0 96px}
+  .hero .wrap{grid-template-columns:1fr 260px;align-items:center;gap:64px}
+  .hero-photo{width:260px;order:2}
+  .facts{padding:0}
+  .facts ul{grid-template-columns:repeat(3,1fr)}
+  .facts li{padding:32px 28px;border-top:0;border-left:1px solid var(--line)}
+  .facts li:first-child{border-left:0;padding-left:0}
+  .cols{grid-template-columns:1fr 1fr;gap:64px}
+  .contact .wrap{grid-template-columns:1fr 1.1fr;gap:72px;align-items:start}
   .bar{display:none}
   body{padding-bottom:0}
   .toast{bottom:32px}
 }
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  *{animation:none!important;transition:none!important}
-}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
-<meta property="og:type" content="website">
-<meta property="og:title" content="Тадей — менеджер з нерухомості STATUS, Івано-Франківськ">
-<meta property="og:description" content="Квартири й будинки в Івано-Франківську: продаж, пошук під запит, консультації.">
-<meta property="og:image" content="https://tadeystatus.com.ua/tadey.jpg">
-<meta property="og:url" content="https://tadeystatus.com.ua/">
-<meta property="og:locale" content="uk_UA">
 </head>
 <body>
 
 <header class="top">
   <div class="wrap">
-    <a class="logo" href="#top" aria-label="STATUS нерухомість, на початок сторінки"><img src="logo.jpg" alt="STATUS нерухомість" width="52" height="52"></a>
+    <a class="logo" href="#top" aria-label="STATUS нерухомість, на початок сторінки"><img src="logo.jpg" alt="STATUS нерухомість" width="46" height="46"></a>
+    <a class="nav-link" href="#services">Послуги</a>
     <a class="nav-link" href="#about">Про мене</a>
     <a class="btn btn-gold" href="#contact">Зв'язатися</a>
   </div>
@@ -221,165 +167,90 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
 <main id="top">
   <section class="hero">
     <div class="wrap">
-      <div class="hero-id">
-        <div class="portrait">
-          
-          <img class="tadey-photo" alt="Тадей, менеджер з нерухомості STATUS" src="tadey.jpg">
+      <div class="hero-photo"><img src="tadey.jpg" alt="Тадей, менеджер з нерухомості агенції STATUS" width="560" height="560"></div>
+      <div>
+        <p class="eyebrow">Агенція STATUS · Івано-Франківськ</p>
+        <h1>Тадей</h1>
+        <p class="lead">Менеджер з нерухомості. Продаю квартири й будинки власників і підбираю житло покупцям в Івано-Франківську та області.</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="tel:+380951669156"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg>+380 95 166 91 56</a>
+          <a class="btn btn-line" href="https://t.me/tadey_status" target="_blank" rel="noopener">Написати в Telegram</a>
         </div>
-        <div>
-          <h1>Тадей</h1>
-          <p class="role">Менеджер з нерухомості агенції STATUS</p>
-          <p class="city"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.1 7-12a7 7 0 0 0-14 0c0 5.9 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg>Івано-Франківськ</p>
+        <div class="socials">
+          <a href="https://instagram.com/tadey_status" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://t.me/tadey_status" target="_blank" rel="noopener">Telegram</a>
+          <a href="viber://chat?number=%2B380951669156">Viber</a>
         </div>
       </div>
-      <p class="lead">Допомагаю продати або купити нерухомість</p>
-      <p class="sublead">Супроводжую від першого дзвінка до підписання угоди</p>
-      <ul class="tags">
-        <li>Квартири різних типів</li>
-        <li>Будинки</li>
+    </div>
+  </section>
+
+  <section class="facts" aria-label="Коротко">
+    <div class="wrap">
+      <ul>
+        <li><b>30+ об'єктів</b><span>нових щомісяця в роботі</span></li>
+        <li><b>Увесь ринок міста</b><span>мої об'єкти, колег з STATUS і напряму від власників</span></li>
+        <li><b>Новобудови й вторинка</b><span>квартири, будинки, ЖК, які ще будуються</span></li>
       </ul>
-      <div class="hero-actions">
-        <a class="btn btn-gold" href="tel:+380951669156"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg>Подзвонити</a>
-        <a class="btn btn-ghost" href="https://t.me/tadey_status" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.1l-4.8-1.5c-1-.3-1-1 .2-1.5L20.5 2.9c.9-.3 1.6.2 1.4 1.4Z"/></svg>Написати в Telegram</a>
-      </div>
-      <div class="hero-links">
-        <a class="insta" href="#video"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg>Відео-знайомство, 1 хв</a>
-        <a class="insta" href="https://instagram.com/tadey_status" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>Мій Instagram: @tadey_status</a>
-      </div>
     </div>
   </section>
 
-  <section class="video-sec" id="video">
+  <section id="services">
     <div class="wrap">
-      <div>
-        <h2>Знайомство за хвилину</h2>
-        <p class="intro">Коротко про те, як я допомагаю продати або купити нерухомість в Івано-Франківську та області.</p>
-      </div>
-      <div>
-        <div class="vframe">
-          <video id="intro-video" playsinline preload="none" poster="video-poster.jpg" aria-label="Відео-знайомство з Тадеєм"></video>
-          <button class="vplay" id="vplay" type="button" aria-label="Увімкнути відео-знайомство">
-            <img src="video-poster.jpg" alt="">
-            <span class="pbtn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5L7 4.5Z"/></svg></span>
-            <span class="vlabel">Дивитися, 1 хв</span>
-          </button>
+      <div class="cols">
+        <div class="col">
+          <p class="eyebrow">Власникам</p>
+          <h2>Продаж вашої квартири чи будинку</h2>
+          <ol class="steps">
+            <li>Обговорюємо ціну, за яку об'єкт реально продати.</li>
+            <li>Знімаю відео й фото, публікую в соцмережах і на площадках оголошень.</li>
+            <li>Ваш об'єкт пропонують своїм покупцям і колеги з команди STATUS.</li>
+            <li>Проводжу покази й супроводжую до підписання угоди.</li>
+          </ol>
+          <a class="btn btn-dark" href="#contact" data-goal="Продати">Обговорити продаж</a>
         </div>
-        <p class="verr" id="verr" hidden>Відео не вдалося відтворити на цьому пристрої.</p>
+        <div class="col">
+          <p class="eyebrow">Покупцям</p>
+          <h2>Підбір житла під ваш запит</h2>
+          <ol class="steps">
+            <li>Ви розповідаєте, що шукаєте і на який бюджет.</li>
+            <li>Підбираю варіанти з усього ринку міста, не лише з власної бази.</li>
+            <li>Їдемо дивитися, і на місці я показую все, що варто знати про квартиру й ЖК.</li>
+            <li>Супроводжую до підписання угоди.</li>
+          </ol>
+          <a class="btn btn-dark" href="#contact" data-goal="Купити">Залишити запит</a>
+        </div>
       </div>
-    </div>
-  </section>
-
-  <section class="help" id="help">
-    <div class="wrap">
-      <h2>Чим я допоможу</h2>
-      <p class="intro">Оберіть свою ситуацію</p>
-      <div class="switch" role="tablist" aria-label="Ваша ситуація">
-        <button role="tab" id="tab-sell" aria-controls="panel-sell" aria-selected="true">Я продаю</button>
-        <button role="tab" id="tab-buy" aria-controls="panel-buy" aria-selected="false" tabindex="-1">Я купую</button>
-      </div>
-
-      <div class="panel" id="panel-sell" role="tabpanel" aria-labelledby="tab-sell">
-        <div class="ill">          <svg viewBox="0 0 320 240" role="img" aria-label="Власник на фоні багатоповерхівки та будинку">
-            <circle cx="160" cy="150" r="92" fill="var(--gold)" opacity=".16"/>
-            <!-- tower -->
-            <polygon points="84,10 76,48 92,48" fill="var(--gold)"/>
-            <rect x="70" y="46" width="28" height="26" rx="2" fill="var(--ill-tower)"/>
-            <rect x="56" y="70" width="56" height="170" rx="3" fill="var(--ill-tower)"/>
-            <g stroke="var(--gold)" stroke-width="1.4" opacity=".55">
-              <line x1="56" y1="92" x2="112" y2="92"/><line x1="56" y1="114" x2="112" y2="114"/><line x1="56" y1="136" x2="112" y2="136"/><line x1="56" y1="158" x2="112" y2="158"/><line x1="56" y1="180" x2="112" y2="180"/><line x1="56" y1="202" x2="112" y2="202"/><line x1="56" y1="224" x2="112" y2="224"/>
-              <line x1="74.7" y1="70" x2="74.7" y2="240"/><line x1="93.3" y1="70" x2="93.3" y2="240"/>
-            </g>
-            <!-- house -->
-            <polygon points="222,182 257,130 292,182" fill="var(--gold)"/>
-            <rect x="230" y="178" width="54" height="62" fill="var(--ill-tower)"/>
-            <rect x="238" y="190" width="14" height="14" rx="1.5" fill="var(--gold)" opacity=".85"/>
-            <rect x="260" y="206" width="14" height="34" rx="2" fill="var(--gold)"/>
-            <!-- person -->
-            <g>
-              <path d="M102 240V216c0-24 22-40 46-44h24c24 4 46 20 46 44v24Z" fill="var(--ill-body)"/>
-              <path d="M146 172l14 24 14-24" fill="none" stroke="var(--gold)" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
-              <rect x="151" y="150" width="18" height="24" rx="7" fill="var(--skin-2)"/>
-              <circle cx="160" cy="130" r="26" fill="var(--skin)"/>
-              <path d="M134 128c0-18 12-28 27-28 16 0 26 10 25 26-6-9-17-13-29-11-10 2-17 7-23 13Z" fill="var(--hair)"/>
-              <circle cx="151" cy="133" r="2.4" fill="#002212"/><circle cx="169" cy="133" r="2.4" fill="#002212"/>
-              <path d="M151 142q9 8 18 0" fill="none" stroke="#002212" stroke-width="2.4" stroke-linecap="round"/>
-            </g>
-          </svg>
-</div>
-        <ul class="services">
-          <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></svg></span><div><h3>Продаж вашого об'єкта</h3><p>Квартира або будинок. Ваш об'єкт рекламую не лише я, а й велика команда STATUS.</p></div></li>
-          <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/></svg></span><div><h3>Консультація щодо продажу та оренди</h3><p>Розберемо вашу ситуацію і вирішимо, як діяти далі.</p></div></li>
-        </ul>
-        <a class="btn btn-green" href="#contact" data-goal="Продати">Обговорити продаж</a>
-      </div>
-
-      <div class="panel" id="panel-buy" role="tabpanel" aria-labelledby="tab-buy" hidden>
-        <div class="ill">          <svg viewBox="0 0 320 240" role="img" aria-label="Покупець, навколо якого гроші">
-            <circle cx="160" cy="150" r="92" fill="var(--gold)" opacity=".16"/>
-            <defs>
-              <g id="bill">
-                <rect x="-24" y="-14" width="48" height="28" rx="4" fill="var(--ill-note)" stroke="var(--gold)" stroke-width="1.6"/>
-                <rect x="-19" y="-9" width="38" height="18" rx="2" fill="none" stroke="var(--gold)" stroke-width="1" opacity=".6"/>
-                <circle r="6.5" fill="none" stroke="var(--gold)" stroke-width="1.4"/>
-                <text y="3.8" text-anchor="middle" font-family="Georgia,serif" font-size="10" font-weight="700" fill="var(--gold)">$</text>
-              </g>
-            </defs>
-            <use href="#bill" transform="translate(70 70) rotate(-78)"/>
-            <use href="#bill" transform="translate(100 62) rotate(-96)"/>
-            <use href="#bill" transform="translate(66 124) rotate(-84)"/>
-            <use href="#bill" transform="translate(96 118) rotate(-100)"/>
-            <use href="#bill" transform="translate(246 70) rotate(-72)"/>
-            <use href="#bill" transform="translate(248 128) rotate(-104)"/>
-            <circle cx="222" cy="176" r="10" fill="var(--gold)"/><circle cx="222" cy="176" r="6" fill="none" stroke="#8C6526" stroke-width="1.2"/>
-            <circle cx="92" cy="180" r="8" fill="var(--gold)"/><circle cx="92" cy="180" r="4.5" fill="none" stroke="#8C6526" stroke-width="1.2"/>
-            <g>
-              <path d="M102 240V216c0-24 22-40 46-44h24c24 4 46 20 46 44v24Z" fill="var(--ill-body)"/>
-              <path d="M146 172l14 24 14-24" fill="none" stroke="var(--gold)" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
-              <rect x="151" y="150" width="18" height="24" rx="7" fill="var(--skin-2)"/>
-              <circle cx="160" cy="130" r="26" fill="var(--skin)"/>
-              <path d="M134 128c0-18 12-28 27-28 16 0 26 10 25 26-6-9-17-13-29-11-10 2-17 7-23 13Z" fill="var(--hair)"/>
-              <circle cx="152" cy="131" r="2.4" fill="#002212"/><circle cx="170" cy="131" r="2.4" fill="#002212"/>
-              <path d="M151 142q9 8 18 0" fill="none" stroke="#002212" stroke-width="2.4" stroke-linecap="round"/>
-            </g>
-          </svg>
-</div>
-        <ul class="services">
-          <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></span><div><h3>Пошук об'єкта під ваш запит</h3><p>Квартири різних типів і будинки в Івано-Франківську та області, під ваші умови.</p></div></li>
-          <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/></svg></span><div><h3>Консультація щодо купівлі та оренди</h3><p>Розберемо ваш запит і вирішимо, з чого почати.</p></div></li>
-        </ul>
-        <a class="btn btn-green" href="#contact" data-goal="Купити">Залишити запит</a>
-      </div>
+      <p class="note">Також консультую щодо продажу та оренди.</p>
     </div>
   </section>
 
   <section class="about" id="about">
     <div class="wrap">
-      <div class="about-photo"><img class="tadey-photo" alt="Тадей, менеджер з нерухомості STATUS" src="tadey.jpg"></div>
-      <div class="about-text">
-        <h2>Про мене</h2>
-        <p>Мене звати Тадей, я менеджер з нерухомості агенції STATUS в Івано-Франківську. Спеціалізуюся на квартирах різних типів та будинках.</p>
-        <p>Допомагаю власникам продати свій об'єкт, а покупцям знайти житло під їхній запит. Ділюся знаннями ринку, а поруч зі мною велика команда STATUS, яка також рекламує об'єкти на продаж.</p>
-      </div>
+      <p class="eyebrow">Про мене</p>
+      <h2>Тадей, агенція STATUS</h2>
+      <p>Я менеджер з нерухомості агенції STATUS в Івано-Франківську. Працюю з квартирами в новобудовах і на вторинному ринку, а також з будинками по місту й області.</p>
+      <p>Майже щодня знімаю об'єкти для своїх сторінок в Instagram і ТікТок, тож добре знаю, що зараз продається в місті і за якими цінами. Телефон і месенджери веду сам, тому відповідаю вам особисто.</p>
     </div>
   </section>
 
   <section class="contact" id="contact">
     <div class="wrap">
       <div>
-        <h2>Зв'яжіться зі мною</h2>
-        <p class="intro">Найшвидше подзвонити або написати в месенджер.</p>
+        <h2>Контакти</h2>
+        <p class="sub">Найшвидше подзвонити або написати в месенджер.</p>
         <ul class="channels">
-          <li><a class="main" href="tel:+380951669156"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg></span><div><small>Телефон</small><span>+380 95 166 91 56</span></div></a></li>
-          <li><a href="https://t.me/tadey_status" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.1l-4.8-1.5c-1-.3-1-1 .2-1.5L20.5 2.9c.9-.3 1.6.2 1.4 1.4Z"/></svg></span><div><small>Telegram</small><span>@tadey_status</span></div></a></li>
-          <li><a href="viber://chat?number=%2B380951669156"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5c5 0 8.5 2.4 8.5 8 0 5.2-3.3 7.8-8.5 7.8-.8 0-1.6 0-2.3-.2L6 21v-3.6C4 16 3.5 13.7 3.5 10.5c0-5.6 3.5-8 8.5-8Z"/><path d="M9.2 7.8c.4-.4 1-.4 1.3 0l.7 1c.3.4.2.9-.1 1.2l-.4.4c.4 1.1 1.3 2 2.4 2.5l.4-.4c.3-.3.8-.4 1.2-.1l1 .7c.4.3.4.9 0 1.3l-.5.5c-.7.7-3 .2-4.8-1.6s-2.3-4.1-1.6-4.8Z"/></svg></span><div><small>Viber</small><span>+380 95 166 91 56</span></div></a></li>
-          <li><a href="https://instagram.com/tadey_status" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></span><div><small>Instagram</small><span>tadey_status</span></div></a></li>
+          <li><a href="tel:+380951669156"><small>Телефон</small><span>+380 95 166 91 56</span></a></li>
+          <li><a href="https://t.me/tadey_status" target="_blank" rel="noopener"><small>Telegram</small><span>@tadey_status</span></a></li>
+          <li><a href="viber://chat?number=%2B380951669156"><small>Viber</small><span>+380 95 166 91 56</span></a></li>
+          <li><a href="https://instagram.com/tadey_status" target="_blank" rel="noopener"><small>Instagram</small><span>@tadey_status</span></a></li>
         </ul>
       </div>
 
       <div>
-        <h3 id="lead-title">Або залиште заявку</h3>
-        <form id="lead" novalidate>
-          <div class="field"><label for="name">Ваше ім'я</label><input id="name" name="name" autocomplete="name" placeholder="Наприклад, Олена" required></div>
+        <h3 id="lead-title">Залишити заявку</h3>
+        <form id="lead" novalidate aria-labelledby="lead-title">
+          <div class="field"><label for="name">Ім'я</label><input id="name" name="name" autocomplete="name" required></div>
           <div class="field"><label for="phone">Телефон</label><input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+380" required></div>
           <fieldset>
             <legend>Що вас цікавить</legend>
@@ -389,11 +260,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
               <input type="radio" name="goal" id="g-consult" value="Консультація" checked><label for="g-consult">Консультація</label>
             </div>
           </fieldset>
-          <div class="field"><label for="note">Опишіть заявку</label><textarea id="note" name="note" rows="5" placeholder="Наприклад: хочу здати квартиру в оренду. Підкажіть, яку ціну ставити і як краще знайти орендарів."></textarea>
-            <button type="button" class="example" id="use-example">Вставити приклад</button></div>
+          <div class="field"><label for="note">Коментар, якщо хочете</label><textarea id="note" name="note" rows="4" placeholder="Наприклад: 2-кімнатна в новобудові, до 70 000 $"></textarea></div>
           <p class="error" id="err" role="alert"></p>
-          <a class="btn btn-gold add" id="send-tg" href="https://t.me/tadey_status" target="_blank" rel="noopener">Додати заявку</a>
-          <p class="hint">Заявка надійде мені напряму, і я передзвоню вам. Зручніше у Viber? <a id="send-viber" href="viber://chat?number=%2B380951669156">Надіслати у Viber</a></p>
+          <button class="btn btn-gold send" id="send-tg" type="submit">Надіслати заявку</button>
+          <p class="hint">Заявка прийде мені напряму, і я передзвоню. Зручніше у Viber? <a id="send-viber" href="viber://chat?number=%2B380951669156">Надіслати у Viber</a></p>
         </form>
       </div>
     </div>
@@ -401,107 +271,65 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
 </main>
 
 <footer>
-  <div class="wrap">
-    <a class="logo" href="#top" aria-label="STATUS нерухомість, на початок сторінки"><img src="logo.jpg" alt="STATUS нерухомість" width="72" height="72"></a>
-    <p>Тадей, менеджер з нерухомості агенції STATUS. Івано-Франківськ</p>
-    <p>+380 95 166 91 56 · @tadey_status</p>
-  </div>
+  <div class="wrap">Тадей, менеджер з нерухомості агенції STATUS, Івано-Франківськ</div>
 </footer>
 
 <nav class="bar" aria-label="Швидкий зв'язок">
   <a class="btn btn-gold" href="tel:+380951669156"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg>Подзвонити</a>
-  <a class="btn btn-ghost" href="https://t.me/tadey_status" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.1l-4.8-1.5c-1-.3-1-1 .2-1.5L20.5 2.9c.9-.3 1.6.2 1.4 1.4Z"/></svg>Telegram</a>
-  <a class="btn btn-ghost" href="viber://chat?number=%2B380951669156"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5c5 0 8.5 2.4 8.5 8 0 5.2-3.3 7.8-8.5 7.8-.8 0-1.6 0-2.3-.2L6 21v-3.6C4 16 3.5 13.7 3.5 10.5c0-5.6 3.5-8 8.5-8Z"/><path d="M9.2 7.8c.4-.4 1-.4 1.3 0l.7 1c.3.4.2.9-.1 1.2l-.4.4c.4 1.1 1.3 2 2.4 2.5l.4-.4c.3-.3.8-.4 1.2-.1l1 .7c.4.3.4.9 0 1.3l-.5.5c-.7.7-3 .2-4.8-1.6s-2.3-4.1-1.6-4.8Z"/></svg>Viber</a>
+  <a class="btn btn-line" href="https://t.me/tadey_status" target="_blank" rel="noopener">Telegram</a>
+  <a class="btn btn-line" href="viber://chat?number=%2B380951669156">Viber</a>
 </nav>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
-function initSite(){
+(function(){
   const $=s=>document.querySelector(s);
-  const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-
-  /* Tabs */
-  const tabs=[$('#tab-sell'),$('#tab-buy')];
-  function select(t){tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on;});}
-  tabs.forEach((t,i)=>{t.addEventListener('click',()=>select(t));t.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const n=tabs[(i+1)%2];select(n);n.focus();}});});
+  const form=$('#lead'),err=$('#err'),btn=$('#send-tg'),vb=$('#send-viber'),toast=$('#toast');let tt;
+  const val=id=>document.getElementById(id).value.trim();
+  const goalNow=()=>(document.querySelector('input[name="goal"]:checked')||{}).value||'Консультація';
 
   document.addEventListener('click',e=>{
-    const goal=e.target.closest('[data-goal]');
-    if(goal){const r=document.querySelector(`input[name="goal"][value="${goal.dataset.goal}"]`);if(r){r.checked=true;setExamples();update();}}
+    const g=e.target.closest('[data-goal]');
+    if(g){const r=document.querySelector(`input[name="goal"][value="${g.dataset.goal}"]`);if(r){r.checked=true;update();}}
   });
 
-  /* Form → message */
-  const form=$('#lead'),err=$('#err'),tg=$('#send-tg'),vb=$('#send-viber'),toast=$('#toast');let tt;
-  const val=id=>document.getElementById(id).value.trim();
   function message(){
-    const goal=(document.querySelector('input[name="goal"]:checked')||{}).value||'Консультація';
-    let m='Вітаю, Тадею! Мене звати '+val('name')+'.\nЦікавить: '+goal.toLowerCase()+'.';
-    m+='\nМій телефон: '+val('phone')+'.';
+    let m='Вітаю, Тадею! Мене звати '+val('name')+'.\nЦікавить: '+goalNow().toLowerCase()+'.\nМій телефон: '+val('phone')+'.';
     if(val('note')) m+='\n'+val('note');
     return m;
   }
-  const EX={
-    "Купити":{note:"Наприклад: шукаю 2-кімнатну квартиру в новобудові, бажано з ремонтом та індивідуальним опаленням. Бюджет до 70 000 $. Розглядаю центр або район біля озера. Можу дивитися у вихідні."},
-    "Продати":{note:"Наприклад: хочу продати 1-кімнатну квартиру, 42 м², 5 поверх з 9. Ремонт 2021 року, залишаю меблі. Хочу зрозуміти, за яку ціну реально продати і як швидко."},
-    "Консультація":{note:"Наприклад: хочу здати квартиру в оренду. Підкажіть, яку ціну ставити і як краще знайти орендарів."}
-  };
-  function goalNow(){return (document.querySelector('input[name="goal"]:checked')||{}).value||'Консультація';}
-  function setExamples(){const e=EX[goalNow()];$('#note').placeholder=e.note;}
-  document.querySelectorAll('input[name="goal"]').forEach(r=>r.addEventListener('change',setExamples));
-  const clean=s=>{s=s.replace('Наприклад: ','');return s.charAt(0).toUpperCase()+s.slice(1);};
-  $('#use-example').addEventListener('click',()=>{const e=EX[goalNow()];$('#note').value=clean(e.note);$('#note').focus();update();});
   function update(){vb.href='viber://chat?number=%2B380951669156&draft='+encodeURIComponent(message());}
-  form.addEventListener('input',update);form.addEventListener('change',update);setExamples();update();
+  form.addEventListener('input',update);form.addEventListener('change',update);update();
+
   function copy(text){
     try{const ta=document.createElement('textarea');ta.value=text;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();const ok=document.execCommand('copy');document.body.removeChild(ta);if(!ok&&navigator.clipboard)navigator.clipboard.writeText(text).catch(()=>{});}
     catch(e){if(navigator.clipboard)navigator.clipboard.writeText(text).catch(()=>{});}
   }
   function show(t){toast.textContent=t;toast.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('on'),4200);}
-  function check(e){
-    const phone=val('phone').replace(/\D/g,'');
-    if(!val('name')){e.preventDefault();err.textContent='Вкажіть, будь ласка, ваше ім\'я.';$('#name').focus();return;}
-    if(phone.length<9){e.preventDefault();err.textContent='Вкажіть номер телефону, щоб я міг вам передзвонити.';$('#phone').focus();return;}
-    err.textContent='';copy(message());show('Текст заявки скопійовано. Вставте його в чат, якщо він не з\'явився.');
+  function valid(){
+    if(!val('name')){err.textContent='Вкажіть, будь ласка, ваше ім\'я.';$('#name').focus();return false;}
+    if(val('phone').replace(/\D/g,'').length<9){err.textContent='Вкажіть номер телефону, щоб я міг вам передзвонити.';$('#phone').focus();return false;}
+    err.textContent='';return true;
   }
+
   let sending=false;
-  tg.addEventListener('click',async e=>{
+  form.addEventListener('submit',async e=>{
     e.preventDefault();
-    const phone=val('phone').replace(/\D/g,'');
-    if(!val('name')){err.textContent='Вкажіть, будь ласка, ваше ім\'я.';$('#name').focus();return;}
-    if(phone.length<9){err.textContent='Вкажіть номер телефону, щоб я міг вам передзвонити.';$('#phone').focus();return;}
-    err.textContent='';
-    if(sending)return;sending=true;const label=tg.textContent;tg.textContent='Надсилаємо…';
-    const fallback=()=>{copy(message());show('Не вдалося надіслати напряму. Текст заявки скопійовано, вставте його в Telegram.');window.open('https://t.me/tadey_status','_blank','noopener');};
+    if(!valid()||sending)return;
+    sending=true;const label=btn.textContent;btn.textContent='Надсилаю…';
     try{
       const r=await fetch('/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:val('name'),phone:val('phone'),goal:goalNow(),note:val('note'),object:'',website:''})});
       if(!r.ok)throw new Error('bad');
-      show('Дякуємо! Заявку надіслано, я скоро вам зателефоную.');
+      show('Дякую! Заявку отримав, скоро вам зателефоную.');
       $('#note').value='';update();
-    }catch(x){fallback();}
-    finally{sending=false;tg.textContent=label;}
+    }catch(x){
+      copy(message());show('Не вдалося надіслати напряму. Текст заявки скопійовано, вставте його в Telegram.');
+      window.open('https://t.me/tadey_status','_blank','noopener');
+    }finally{sending=false;btn.textContent=label;}
   });
-  vb.addEventListener('click',e=>{update();check(e);});
-  form.addEventListener('submit',e=>e.preventDefault());
-}
-initSite();
-</script>
-
-<script>
-(function(){
-  var v=document.getElementById('intro-video'),btn=document.getElementById('vplay'),err=document.getElementById('verr');
-  function start(){
-    v.src='intro.mp4';
-    v.controls=true;
-    btn.hidden=true;
-    var p=v.play();
-    if(p&&p.catch)p.catch(function(){});
-  }
-  v.addEventListener('error',function(){btn.hidden=false;err.hidden=false;});
-  btn.addEventListener('click',start);
+  vb.addEventListener('click',e=>{update();if(!valid()){e.preventDefault();return;}copy(message());show('Текст заявки скопійовано. Вставте його в чат, якщо він не з\'явився.');});
 })();
 </script>
 </body>
 </html>
-
-</body></html>
